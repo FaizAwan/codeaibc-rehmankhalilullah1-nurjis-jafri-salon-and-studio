@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-nurjis-jafri-salon-and-studio
-nurjis-jafri-salon-and-studio by Rehman Khalilullah
+# nurjis-jafri-salon-and-studio
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/nurjis-jafri-salon-and-studio/
